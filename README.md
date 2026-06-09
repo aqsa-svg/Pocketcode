@@ -50,7 +50,8 @@ real GitHub-star counts or analytics, add the keys in the Vercel dashboard
 
 ## Notes
 
-> The hero stats (12.4k stars, 86k installs, 9,200 devs) are **placeholders**.
-> Replace them with real numbers before shipping.
+> Update `GITHUB_URL` and `WEB_APP_URL` at the top of [`app/page.tsx`](app/page.tsx)
+> to point at your real repo and deployed app. Hero stats are honest trust
+> signals (open source / E2E / free), not fabricated numbers.
 
 Not affiliated with Anthropic.

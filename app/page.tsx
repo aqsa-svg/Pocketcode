@@ -2,6 +2,10 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
+/* ---------- config: update these once your repo / app exist ---------- */
+const GITHUB_URL = "https://github.com/your-username/Pocketcode"; // TODO: your repo URL
+const WEB_APP_URL = "#get"; // TODO: your deployed web-app URL (placeholder jumps to Get Started)
+
 /* ---------- data ---------- */
 
 type PhoneMsg =
@@ -239,18 +243,18 @@ export default function Home() {
 
             <div className="stats">
               <div className="stat">
-                <div className="num">12.4k</div>
-                <div className="lbl">⭐ GitHub stars</div>
+                <div className="num">100%</div>
+                <div className="lbl">open source</div>
               </div>
               <div className="stat">
                 <div className="num">
-                  <span className="grad2">86k+</span>
+                  <span className="grad2">E2E</span>
                 </div>
-                <div className="lbl">npm installs / mo</div>
+                <div className="lbl">encrypted, always</div>
               </div>
               <div className="stat">
-                <div className="num">9,200</div>
-                <div className="lbl">active developers</div>
+                <div className="num">$0</div>
+                <div className="lbl">free · bring your own key</div>
               </div>
             </div>
           </div>
@@ -465,11 +469,11 @@ export default function Home() {
               </button>
             </div>
             <div className="cta-row" style={{ justifyContent: "center" }}>
-              <a href="#" className="btn btn-primary">
+              <a href={WEB_APP_URL} className="btn btn-primary">
                 Open Web App →
               </a>
               <a
-                href="https://github.com/"
+                href={GITHUB_URL}
                 className="btn btn-ghost"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -490,7 +494,7 @@ export default function Home() {
             <a href="#features">Features</a>
             <a href="#how">How it works</a>
             <a href="#faq">FAQ</a>
-            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+            <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
           </div>
