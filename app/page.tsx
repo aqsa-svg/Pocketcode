@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 /* ---------- config: update these once your repo / app exist ---------- */
-const GITHUB_URL = "https://github.com/your-username/Pocketcode"; // TODO: your repo URL
+const GITHUB_URL = "https://github.com/aqsa-svg/Pocketcode"; // TODO: your repo URL
 const WEB_APP_URL = "#get"; // TODO: your deployed web-app URL (placeholder jumps to Get Started)
 
 /* ---------- data ---------- */
